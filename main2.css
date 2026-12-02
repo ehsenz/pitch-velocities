@@ -1,0 +1,101 @@
+/* TEMPLATE 1: A single column. This file only handles LAYOUT.
+   You choose the colors and fonts (see the marked section at the bottom). */
+
+body {
+  margin: 0;
+}
+
+/* One centered column that shrinks on a phone */
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Images shrink to fit the column */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Chart slots */
+.chart {
+  margin-top: 24px;
+  margin-bottom: 8px;
+}
+
+.caption {
+  font-family: "Source Sans 3", Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  margin-top: 0;
+}
+
+/* The gray box stands in for a chart. Delete the box, and this rule, once your chart is in. */
+
+
+
+/* ---- YOUR COLORS AND FONTS ----
+   These starter values already work. CHANGE THEM to make the page yours: edit the value
+   after each colon (for example, change #222222 to another color), save, then refresh.
+   Leave the colons, the semicolons and the curly braces alone.
+   Then write your own rules at the very bottom of this file for the deck, byline,
+   captions and source line. Look at sites you like with Inspect for ideas. */
+
+body {
+  font-family: Georgia, "Times new Roman", serif;
+  color: #252b33;
+  background-color: #fcfbf4;
+}
+
+h1 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 40px;
+  color: #142b4d;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  max-width: 850px;
+}
+
+h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 35px;
+  color: #142b4d;
+  font-weight: normal;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  max-width: 850px;
+}
+
+
+
+a {
+  color: #0645AD;
+}
+
+/* ---- WRITE YOUR OWN RULES BELOW THIS LINE ---- */
+
+
+.byline {
+  font-family: "source sans 3", Helvetica, Arial, sans-serif;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.deck {
+  font-family: "Source Sans 3", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  color: #555e69;
+  margin-top: 0;
+  margin-bottom: 20px;
+  max-width: 850px;
+}
+
+.source {
+  max-width: 700px;
+  border-top: 2px solid #142b4d;
+  padding-top: 15px;
+  margin-top: 45px;
+  font-family: "Source Sans 3", Helvetica, Arial, sans-serif;
+  font-size: 13px;
+  color: #69717c;
+}
